@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+opencv-python
+mtcnn
+keras-facenet
+scikit-learn
+pandas
+numpy
+joblib
+jinja2
+tensorflow==2.12
+streamlit
