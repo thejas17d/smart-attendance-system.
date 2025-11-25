@@ -9,5 +9,5 @@ pandas
 numpy
 joblib
 jinja2
-tensorflow==2.12
+tensorflow
 streamlit
